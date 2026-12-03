@@ -1,0 +1,343 @@
+/* Rregullimi i pergjithshem */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111111;
+    color: white;
+}
+
+/* Header */
+
+header {
+    background-color: black;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 3px solid #ffcc00;
+}
+
+header h1 {
+    color: #ffcc00;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+header img {
+    width: 100px;
+}
+
+/* Navigacioni */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #ffcc00;
+    color: black;
+}
+
+/* Ballina */
+
+.hero {
+    background-color: #181818;
+    text-align: center;
+    padding: 80px 20px;
+    border-bottom: 3px solid #ffcc00;
+}
+
+.hero h1,
+.hero h2 {
+    color: #ffcc00;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+/* Pjesa kryesore */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+section h2 {
+    color: #ffcc00;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+/* Historiku */
+
+.historiku {
+    background-color: #181818;
+    padding: 35px;
+    border-radius: 12px;
+    border: 2px solid #ffcc00;
+}
+
+.historiku h2 {
+    color: #ffcc00;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.historiku h3 {
+    color: #ffcc00;
+    font-size: 23px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ffcc00;
+    padding-bottom: 10px;
+}
+
+.historiku p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.historiku ul {
+    list-style: none;
+}
+
+.historiku li {
+    background-color: #292929;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 4px solid #ffcc00;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.historiku li:hover {
+    background-color: #ffcc00;
+    color: black;
+}
+
+/* Lojtaret */
+
+.lojtaret,
+.players {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+.lojtari,
+.player,
+.player-card {
+    background-color: #222222;
+    border: 2px solid #ffcc00;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.lojtari:hover,
+.player:hover,
+.player-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #ffcc00;
+}
+
+.lojtari img,
+.player img,
+.player-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.lojtari h3,
+.player h3,
+.player-card h3 {
+    color: #ffcc00;
+    margin: 15px 0;
+}
+
+/* Trajneri */
+
+.trajneri {
+    background-color: #222222;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    border: 2px solid #ffcc00;
+}
+
+.trajneri img {
+    width: 250px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.trajneri h3 {
+    color: #ffcc00;
+    margin: 15px;
+}
+
+/* Login forma */
+
+.login,
+.login-form,
+.login-container {
+    max-width: 400px;
+    margin: 50px auto;
+    background-color: #222222;
+    padding: 30px;
+    border: 2px solid #ffcc00;
+    border-radius: 12px;
+}
+
+.login h2,
+.login-form h2,
+.login-container h2 {
+    text-align: center;
+    color: #ffcc00;
+    margin-bottom: 25px;
+}
+
+/* Format */
+
+form label {
+    display: block;
+    margin: 10px 0;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background-color: #333333;
+    color: white;
+    border: 1px solid #ffcc00;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: 2px solid #ffcc00;
+}
+
+button,
+input[type="submit"] {
+    background-color: #ffcc00;
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #e6b800;
+}
+
+/* Kontakti */
+
+.kontakti {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #222222;
+    border: 2px solid #ffcc00;
+    border-radius: 12px;
+}
+
+.kontakti h2 {
+    color: #ffcc00;
+    text-align: center;
+}
+
+.kontakti p {
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.kontakti a {
+    color: #ffcc00;
+}
+
+/* Footer */
+
+footer {
+    background-color: black;
+    color: #ffcc00;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 3px solid #ffcc00;
+}
+
+/* Pershtatja per telefon */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .hero h1,
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .historiku {
+        padding: 20px;
+    }
+
+    .lojtaret,
+    .players {
+        grid-template-columns: 1fr;
+    }
+
+    .login,
+    .login-form,
+    .login-container,
+    .kontakti {
+        margin: 20px auto;
+        padding: 20px;
+    }
+}
