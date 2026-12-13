@@ -1013,3 +1013,52 @@ body {
 .kutia-mireseardhjes button:hover {
     background: white;
 }
+
+.ekipet {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+}
+
+.ekipet img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+.ekipet img:hover {
+    transform: scale(1.15);
+}
+
+.ekipet h3 {
+    color: gold;
+    text-align: center;
+    font-size: 18px;
+}
+/* LOGOT E KLUBEVE TE NDESHJET */
+
+.ndeshja .logot-klubeve {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.ndeshja .logot-klubeve img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.ndeshja .logot-klubeve h2 {
+    color: gold;
+    font-size: 25px;
+}
+
+.ndeshja .logot-klubeve img:hover {
+    transform: scale(1.1);
+}
