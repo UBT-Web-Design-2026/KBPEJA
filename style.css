@@ -759,3 +759,209 @@ body {
     height: auto;
     border-radius: 10px;
 }
+/* ============================ */
+/*        BALLINA E RE          */
+/* ============================ */
+
+.ballina-kryesore {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 45px;
+    background-color: rgba(0, 0, 0, 0.85);
+    border: 2px solid #ffcc00;
+    border-radius: 18px;
+    box-sizing: border-box;
+}
+
+.ballina-teksti {
+    flex: 1;
+    color: white;
+}
+
+.ballina-teksti h3 {
+    color: #ffcc00;
+    letter-spacing: 5px;
+}
+
+.ballina-teksti h1 {
+    color: #ffcc00;
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+.ballina-teksti h2 {
+    color: white;
+    font-size: 23px;
+}
+
+.ballina-teksti p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #dddddd;
+}
+
+.ballina-kryesore img {
+    width: 40%;
+    height: auto;
+    border: 2px solid #ffcc00;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(255, 204, 0, 0.3);
+}
+
+/* BUTONAT */
+
+.ballina-butonat {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.ballina-butonat a,
+.kartela-ballina a {
+    display: inline-block;
+    background-color: #ffcc00;
+    color: black;
+    padding: 13px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.ballina-butonat a:hover,
+.kartela-ballina a:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+/* STATISTIKAT */
+
+.statistikat-klubit {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.statistika {
+    background-color: rgba(0, 0, 0, 0.85);
+    border: 1px solid #ffcc00;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.statistika h2 {
+    color: #ffcc00;
+    font-size: 42px;
+    margin: 10px 0;
+}
+
+.statistika p {
+    color: white;
+    font-size: 16px;
+}
+
+.statistika:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(255, 204, 0, 0.3);
+}
+
+/* KARTELAT E BALLINES */
+
+.zbulimi-klubit {
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.zbulimi-klubit > h2 {
+    color: #ffcc00;
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.kartelat-ballina {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.kartela-ballina {
+    background-color: rgba(0, 0, 0, 0.9);
+    border: 1px solid #ffcc00;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.kartela-ballina:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(255, 204, 0, 0.3);
+}
+
+.kartela-ballina img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.kartela-permbajtja {
+    padding: 25px;
+}
+
+.kartela-permbajtja h3 {
+    color: #ffcc00;
+    font-size: 23px;
+}
+
+.kartela-permbajtja p {
+    color: white;
+    line-height: 1.7;
+}
+
+.kartela-permbajtja a {
+    margin-top: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .ballina-kryesore {
+        flex-direction: column;
+        padding: 25px;
+        margin: 20px;
+        text-align: center;
+    }
+
+    .ballina-kryesore img {
+        width: 100%;
+    }
+
+    .ballina-teksti h1 {
+        font-size: 30px;
+    }
+
+    .ballina-butonat {
+        justify-content: center;
+    }
+
+    .statistikat-klubit {
+        grid-template-columns: repeat(2, 1fr);
+        margin: 20px;
+    }
+
+    .kartelat-ballina {
+        grid-template-columns: 1fr;
+        margin: 20px;
+    }
+}
