@@ -17,7 +17,7 @@
             <a href="historiku.html">Historiku</a>
             <a href="lojtaret.html">Lojtaret</a>
             <a href="ndeshjet.html">Ndeshjet</a>
-            <a href="bileta.html">Biletat</a>
+            <a href="biletat.html">Biletat</a>
             <a href="login.html">Login</a>
         </nav>
     </header>
@@ -44,7 +44,9 @@
                 <input type="password" id="password"
                        placeholder="Shkruaj kodin" required>
 
-                <button type="submit">KYCU</button>
+                <button type="button" onclick="login()">
+                    KYCU
+                </button>
 
                 <p id="mesazhiLogin"></p>
 
@@ -59,6 +61,27 @@
     </footer>
 
     <script src="script.js"></script>
+    <div id="mireseardhja" class="mireseardhja">
+
+    <div class="kutia-mireseardhjes">
+
+        <h2>KB PEJA</h2>
+
+        <h1>MIRE SE ERDHE!</h1>
+
+        <h2 id="emriPerdoruesit"></h2>
+
+        <p>Kycja juaj u realizua me sukses!</p>
+
+        <p>Nje qytet. Nje klub. Nje krenari.</p>
+
+        <button type="button" onclick="vazhdoTeBiletat()">
+            VAZHDO TE BILETAT
+        </button>
+
+    </div>
+
+</div>
 
 </body>
 </html>

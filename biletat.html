@@ -17,7 +17,7 @@
             <a href="historiku.html">Historiku</a>
             <a href="lojtaret.html">Lojtaret</a>
             <a href="ndeshjet.html">Ndeshjet</a>
-            <a href="bileta.html">Biletat</a>
+            <a href="biletat.html">Biletat</a>
             <a href="login.html">Login</a>
         </nav>
     </header>
@@ -32,9 +32,10 @@
 
             <div class="bileta-standard">
 
-                <img src="biletat.png" alt="Biletat KB Peja">
+                <img src="biletat.png" alt="Biletat e KB Pejes">
 
                 <h2>BILETA STANDARD</h2>
+
                 <h3>3.00 EURO</h3>
 
                 <p>
@@ -52,57 +53,60 @@
                 <form id="formaBiletave" class="forma-biletave">
 
                     <label for="emri">Emri dhe mbiemri:</label>
-                    <input type="text" id="emri" required>
+
+                    <input type="text" id="emri" readonly>
 
                     <label for="ndeshja">Zgjedh ndeshjen:</label>
 
-                    <select id="ndeshja" required>
+                    <select id="ndeshja">
+
                         <option value="">Zgjedh ndeshjen</option>
+
                         <option>KB Peja - KB Bora</option>
+
                         <option>KB Peja - KB Trepca</option>
+
                         <option>KB Peja - KB Bashkimi</option>
+
                         <option>KB Peja - KB Prishtina</option>
+
                         <option>KB Peja - KB Ylli</option>
+
                     </select>
 
                     <label>Numri i biletave:</label>
 
                     <div class="sasia-biletave">
 
-                        <button type="button" id="minus">-</button>
+                        <button type="button" id="minus"
+                                onclick="hiqBilete()">-</button>
 
                         <span id="numri">1</span>
 
-                        <button type="button" id="plus">+</button>
+                        <button type="button" id="plus"
+                                onclick="shtoBilete()">+</button>
 
                     </div>
 
                     <div class="cmimi-total">
+
                         <span>Totali:</span>
+
                         <strong id="totali">3.00 Euro</strong>
+
                     </div>
 
-                    <button type="submit">
+                    <button type="button" onclick="rezervo()">
                         KONFIRMO REZERVIMIN
                     </button>
 
                     <p>Rezervim demonstrues per projekt.</p>
 
-                </form>
-
-                <div id="konfirmimi" hidden>
-
-                    <h2>REZERVIMI DEMONSTRUES U KRYE!</h2>
-
-                    <p id="detajetRezervimit"></p>
-
-                    <p id="kodiRezervimit"></p>
-
-                    <button type="button" id="rezervoPerseri">
-                        Rezervo perseri
+                    <button type="button" id="logout" onclick="logout()">
+                        Dil nga llogaria
                     </button>
 
-                </div>
+                </form>
 
             </div>
 
