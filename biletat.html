@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biletat - KB Peja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>KB PEJA</h1>
+
+        <nav>
+            <a href="indeks.html">Ballina</a>
+            <a href="historiku.html">Historiku</a>
+            <a href="lojtaret.html">Lojtaret</a>
+            <a href="ndeshjet.html">Ndeshjet</a>
+            <a href="bileta.html">Biletat</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2 class="titulli-biletave">
+            SIGURO VENDIN TEND NE TRIBUNA
+        </h2>
+
+        <section class="biletat-container">
+
+            <div class="bileta-standard">
+
+                <img src="biletat.png" alt="Biletat KB Peja">
+
+                <h2>BILETA STANDARD</h2>
+                <h3>3.00 EURO</h3>
+
+                <p>
+                    Nje qytet, nje klub, nje dashuri!
+                    Behu pjese e atmosferes ne Karagaci
+                    dhe perkrahe KB Pejen drejt fitores.
+                </p>
+
+            </div>
+
+            <div class="rezervimi">
+
+                <h2>REZERVO BILETEN</h2>
+
+                <form id="formaBiletave" class="forma-biletave">
+
+                    <label for="emri">Emri dhe mbiemri:</label>
+                    <input type="text" id="emri" required>
+
+                    <label for="ndeshja">Zgjedh ndeshjen:</label>
+
+                    <select id="ndeshja" required>
+                        <option value="">Zgjedh ndeshjen</option>
+                        <option>KB Peja - KB Bora</option>
+                        <option>KB Peja - KB Trepca</option>
+                        <option>KB Peja - KB Bashkimi</option>
+                        <option>KB Peja - KB Prishtina</option>
+                        <option>KB Peja - KB Ylli</option>
+                    </select>
+
+                    <label>Numri i biletave:</label>
+
+                    <div class="sasia-biletave">
+
+                        <button type="button" id="minus">-</button>
+
+                        <span id="numri">1</span>
+
+                        <button type="button" id="plus">+</button>
+
+                    </div>
+
+                    <div class="cmimi-total">
+                        <span>Totali:</span>
+                        <strong id="totali">3.00 Euro</strong>
+                    </div>
+
+                    <button type="submit">
+                        KONFIRMO REZERVIMIN
+                    </button>
+
+                    <p>Rezervim demonstrues per projekt.</p>
+
+                </form>
+
+                <div id="konfirmimi" hidden>
+
+                    <h2>REZERVIMI DEMONSTRUES U KRYE!</h2>
+
+                    <p id="detajetRezervimit"></p>
+
+                    <p id="kodiRezervimit"></p>
+
+                    <button type="button" id="rezervoPerseri">
+                        Rezervo perseri
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 KB PEJA</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
